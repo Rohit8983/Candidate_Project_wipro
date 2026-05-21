@@ -9,7 +9,7 @@ This project follows **industry-standard coding practices** and demonstrates rea
 ## **📌 Project Overview**
 
 The **Candidate Project** is built to automate the evaluation and storage of candidate assessment results.
-It accepts candidate information, applies business rules to determine **PASS / FAIL**, and stores the final result securely in a MySQL database.
+It accepts candidate information, applies business rules to determine **PASS / FAIL**, and stores the final result securely in a MySQL database!
 
 ---
 
